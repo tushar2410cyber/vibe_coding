@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sovereign Mind | Find Your Mental Independence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        .hero-bg {
+            background-color: #1e293b; /* slate-800 */
+        }
+        .modal-overlay {
+            transition: opacity 0.3s ease;
+        }
+        .modal-container {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .font-signature {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Styles for active and inactive tabs */
+        .tab-btn.active {
+            background-color: #0ea5e9; /* sky-500 */
+            color: white;
+        }
+        .tab-btn {
+            background-color: #334155; /* slate-700 */
+            color: #cbd5e1; /* slate-300 */
+        }
+        /* Simple spinner for loading states */
+        .loader {
+            border: 4px solid #f3f3f3; /* Light grey */
+            border-top: 4px solid #38bdf8; /* Sky-400 */
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="text-slate-700">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-800">The Sovereign Mind</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#philosophy" class="hover:text-sky-500 transition-colors">Philosophy</a>
+                <a href="#journal" class="hover:text-sky-500 transition-colors">Journal</a>
+                <a href="#course" class="hover:text-sky-500 transition-colors">Course</a>
+                <a href="#coaching" class="hover:text-sky-500 transition-colors">Coaching</a>
+            </nav>
+            <a href="#course" class="hidden md:block bg-sky-500 text-white font-semibold px-5 py-2 rounded-lg hover:bg-sky-600 transition-all shadow-sm">Begin Now</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white pt-32 pb-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Stop asking for permission to be yourself.</h1>
+                <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8">Mental independence isn't about isolation. It's about finding the confidence to trust your own compass, navigate life on your terms, and build relationships from a place of strength, not need.</p>
+                <a href="#philosophy" class="bg-white text-slate-800 font-bold px-8 py-4 rounded-lg hover:bg-slate-200 transition-all text-lg shadow-lg">Discover the Path</a>
+            </div>
+        </section>
+
+        <!-- Pain Points Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Does any of this sound familiar?</h2>
+                    <p class="text-slate-600 mb-12">Mental dependence is exhausting. It's a quiet weight that shows up in subtle ways.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="bg-slate-50 p-8 rounded-xl border border-slate-200"><h3 class="text-xl font-semibold mb-3">The Endless Poll</h3><p>You can't make a decision—big or small—without consulting multiple people, fearing you'll make the "wrong" choice.</p></div>
+                    <div class="bg-slate-50 p-8 rounded-xl border border-slate-200"><h3 class="text-xl font-semibold mb-3">Emotional Whiplash</h3><p>Your mood for the day is set by someone else's approval or criticism. A compliment makes you soar; silence makes you sink.</p></div>
+                    <div class="bg-slate-50 p-8 rounded-xl border border-slate-200"><h3 class="text-xl font-semibold mb-3">The Fading "You"</h3><p>You've said "yes" to things you hate and "no" to things you love for so long, you're not sure what you actually want anymore.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section (Philosophy) -->
+        <section id="philosophy" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2"><img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1?q=80&w=1887&auto=format&fit=crop" alt="A person holding a compass, symbolizing inner guidance and freedom." class="rounded-xl shadow-2xl w-full"></div>
+                    <div class="md:w-1/2"><span class="text-sky-500 font-semibold">THE DESTINATION</span><h2 class="text-3xl md:text-4xl font-bold my-4">Imagine a life guided by your own inner authority.</h2><p class="text-slate-600 mb-6">This isn't about pushing people away. It's about pulling yourself closer. Mental independence is the freedom to:</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span><strong class="text-slate-800">Trust Yourself.</strong> Make choices with a sense of calm confidence, knowing you can handle the outcome.</span></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span><strong class="text-slate-800">Set Boundaries with Ease.</strong> Say "no" without guilt and protect your energy as a non-negotiable priority.</span></li>
+                            <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span><strong class="text-slate-800">Build Authentic Connections.</strong> Form relationships based on genuine choice and mutual respect, not neediness.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto"><h2 class="text-3xl md:text-4xl font-bold mb-4">Tools for Your Journey</h2><p class="text-slate-600 mb-12">Mental independence is a skill. Like any skill, it can be learned, practiced, and mastered. We offer resources for every stage of the path.</p></div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden flex flex-col"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1973&auto=format&fit=crop" alt="An open journal with a pen, ready for writing insights." class="w-full h-48 object-cover"><div class="p-6 flex-grow flex flex-col"><h3 class="text-xl font-bold mb-2">The Journal</h3><p class="text-slate-600 mb-4 flex-grow">Free articles, insights, and practical frameworks to help you understand the psychology of independence.</p><a href="#journal" class="mt-auto text-sky-500 font-semibold hover:text-sky-600">Explore Articles &rarr;</a></div></div>
+                    <div class="bg-slate-800 text-white rounded-xl border border-slate-700 overflow-hidden flex flex-col shadow-2xl transform md:scale-105"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2070&auto=format&fit=crop" alt="A winding path leading towards a bright mountain horizon, symbolizing a journey." class="w-full h-48 object-cover"><div class="p-6 flex-grow flex flex-col"><span class="text-sky-400 font-semibold text-sm">FLAGSHIP COURSE</span><h3 class="text-xl font-bold mb-2 mt-1">The Sovereign Path</h3><p class="text-slate-300 mb-4 flex-grow">A structured, 8-week video course to guide you step-by-step from dependence to self-sovereignty.</p><a href="#course" class="mt-auto bg-white text-slate-800 font-bold px-6 py-2 rounded-lg hover:bg-slate-200 transition-all text-center">View Course Details &rarr;</a></div></div>
+                    <div class="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden flex flex-col"><img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?q=80&w=2070&auto=format&fit=crop" alt="Two people in a supportive conversation, representing personal guidance." class="w-full h-48 object-cover"><div class="p-6 flex-grow flex flex-col"><h3 class="text-xl font-bold mb-2">1-on-1 Guidance</h3><p class="text-slate-600 mb-4 flex-grow">Personalized coaching for those who want a dedicated guide to help them navigate their unique challenges.</p><a href="#coaching" class="mt-auto text-sky-500 font-semibold hover:text-sky-600">Explore Coaching &rarr;</a></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journal Section -->
+        <section id="journal" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto"><h2 class="text-3xl md:text-4xl font-bold mb-4">From the Journal</h2><p class="text-slate-600 mb-12">Actionable ideas and reflections on the path to a sovereign mind. No fluff, just frameworks.</p></div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 hover:shadow-lg transition-shadow flex flex-col"><p class="text-sm text-slate-500 mb-2">Boundaries</p><h3 class="text-xl font-semibold mb-3 flex-grow">The Non-Negotiable 'No': How to Reclaim Your Time and Energy</h3><button data-modal="journal1" class="modal-trigger mt-auto text-sky-500 font-semibold text-left">Read More &rarr;</button></div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 hover:shadow-lg transition-shadow flex flex-col"><p class="text-sm text-slate-500 mb-2">Self-Trust</p><h3 class="text-xl font-semibold mb-3 flex-grow">Making Decisions Without a Committee: A 3-Step Guide</h3><button data-modal="journal2" class="modal-trigger mt-auto text-sky-500 font-semibold text-left">Read More &rarr;</button></div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 hover:shadow-lg transition-shadow flex flex-col"><p class="text-sm text-slate-500 mb-2">Relationships</p><h3 class="text-xl font-semibold mb-3 flex-grow">From Needing to Wanting: Building Connections on a Foundation of Strength</h3><button data-modal="journal3" class="modal-trigger mt-auto text-sky-500 font-semibold text-left">Read More &rarr;</button></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Section -->
+        <section id="course" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <span class="text-sky-500 font-semibold">FLAGSHIP COURSE</span>
+                    <h2 class="text-3xl md:text-4xl font-bold my-4">The Sovereign Path: An 8-Week Transformation</h2>
+                    <p class="text-slate-600 mb-12">This isn't just a course; it's a structured, step-by-step operating system for your mind. We'll give you the tools, frameworks, and support to move from dependence to deep, unshakable self-trust.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <div class="bg-slate-50 p-6 rounded-lg border"><h4 class="font-bold text-lg">Weeks 1-2</h4><p class="text-slate-600">The Foundation of Self</p></div>
+                    <div class="bg-slate-50 p-6 rounded-lg border"><h4 class="font-bold text-lg">Weeks 3-4</h4><p class="text-slate-600">Architecting Boundaries</p></div>
+                    <div class="bg-slate-50 p-6 rounded-lg border"><h4 class="font-bold text-lg">Weeks 5-6</h4><p class="text-slate-600">The Inner Compass</p></div>
+                    <div class="bg-slate-50 p-6 rounded-lg border"><h4 class="font-bold text-lg">Weeks 7-8</h4><p class="text-slate-600">Sovereign Relationships</p></div>
+                </div>
+                <div class="text-center mt-12">
+                    <div class="bg-slate-100 inline-block p-4 rounded-lg mb-6">
+                        <p class="text-slate-500 line-through">Regular Price: ₹25,000</p>
+                        <p class="text-3xl font-bold text-slate-800">Today's Price: ₹20,000</p>
+                    </div>
+                    <div>
+                        <button id="enroll-now-btn" class="bg-sky-500 text-white font-bold px-10 py-4 rounded-lg hover:bg-sky-600 transition-all text-lg shadow-lg">Enroll Now & Save 20%</button>
+                        <p class="text-slate-500 mt-3 font-semibold">Limited-time offer! The next cohort starts September 1st.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coaching Section -->
+        <section id="coaching" class="py-20 bg-slate-800 text-white">
+             <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 text-center md:text-left">
+                        <span class="text-sky-400 font-semibold">1-ON-1 GUIDANCE WITH TUSHAR GARG</span>
+                        <h2 class="text-3xl md:text-4xl font-bold my-4">Accelerate Your Journey with a Personal Guide</h2>
+                        <p class="text-slate-300 mb-6">For those who want a dedicated partner, Tushar Garg will help you navigate unique challenges and provide accountability. Coaching is the most direct path to integrating these principles into your life.</p>
+                        <div class="bg-slate-700/50 border border-slate-600 p-6 rounded-lg mb-6">
+                            <p class="text-3xl font-bold text-white mb-2">₹75,000<span class="text-lg text-slate-300 font-normal"> / 4-session package</span></p>
+                            <p class="text-slate-300">Includes a personalized roadmap and direct support between sessions.</p>
+                        </div>
+                        <div id="consultation-area">
+                            <button id="show-consult-form" class="bg-white text-slate-800 font-bold px-8 py-3 rounded-lg hover:bg-slate-200 transition-all text-lg shadow-md w-full md:w-auto">Book a Free Consultation</button>
+                            <p id="consultation-spots-text" class="text-slate-400 mt-3 text-sm">Limited weekly consultation spots available.</p>
+                            <form id="consult-form" class="hidden mt-4 bg-slate-700 p-6 rounded-lg text-left transition-all">
+                                <h4 class="text-xl font-bold text-white mb-4">Request a Consultation</h4>
+                                <div class="mb-4"><label for="name" class="block text-slate-300 mb-2 text-sm">Full Name</label><input type="text" id="name" name="name" class="w-full bg-slate-800 border border-slate-600 rounded-lg p-2 text-white focus:outline-none focus:ring-2 focus:ring-sky-500" required></div>
+                                <div class="mb-4"><label for="phone" class="block text-slate-300 mb-2 text-sm">Phone Number</label><input type="tel" id="phone" name="phone" class="w-full bg-slate-800 border border-slate-600 rounded-lg p-2 text-white focus:outline-none focus:ring-2 focus:ring-sky-500" required></div>
+                                <button type="submit" class="w-full bg-sky-500 text-white font-bold py-3 rounded-lg hover:bg-sky-600 transition-colors">Submit Request</button>
+                            </form>
+                            <div id="form-success-message" class="hidden mt-4 bg-green-900/50 border border-green-700 text-green-300 p-4 rounded-lg text-center"><p class="font-bold">Thank you!</p><p>Your request has been received. We will contact you shortly.</p></div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <div class="bg-slate-700 p-8 rounded-xl space-y-4">
+                            <p class="flex items-center"><svg class="w-5 h-5 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Personalized roadmap and strategy.</p>
+                            <p class="flex items-center"><svg class="w-5 h-5 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Weekly deep-dive sessions.</p>
+                            <p class="flex items-center"><svg class="w-5 h-5 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Direct support for real-time challenges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gemini API Section: Thought Reframer -->
+        <section id="thought-reframer" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Reframe Your Negative Thoughts</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-8">Your thoughts create your reality. Enter a negative or self-limiting thought below, and let our AI guide help you find a more empowering perspective.</p>
+                
+                <div class="max-w-xl mx-auto">
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-200">
+                        <textarea id="negative-thought-input" class="w-full p-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" rows="3" placeholder="For example: 'I'll never be good enough to get that promotion.'"></textarea>
+                        <button id="reframe-thought-btn" class="mt-4 w-full bg-sky-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-600 transition-all text-lg shadow-md flex items-center justify-center gap-2">
+                            <span class="sparkle">✨</span>
+                            <span>Reframe My Thought</span>
+                        </button>
+                        <div id="reframe-loader" class="hidden mt-6 flex justify-center"><div class="loader"></div></div>
+                        <div id="reframe-result" class="hidden mt-6 text-left bg-sky-50 border border-sky-200 p-4 rounded-lg">
+                            <p class="font-bold text-slate-800">A More Empowering Perspective:</p>
+                            <p id="reframe-text" class="text-slate-700 mt-2 whitespace-pre-wrap"></p>
+                        </div>
+                        <div id="reframe-error" class="hidden mt-6 text-left bg-red-50 border border-red-200 p-4 rounded-lg">
+                             <p class="font-bold text-red-800">Oops! Something went wrong. Please try again.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Founder Section -->
+        <section class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/3 text-center"><img src="https://placehold.co/400x400/1e293b/ffffff?text=TG" alt="Initials of founder Tushar Garg" class="rounded-full w-48 h-48 mx-auto shadow-xl"></div>
+                    <div class="md:w-2/3"><h2 class="text-3xl md:text-4xl font-bold mb-4">A Word From the Founder</h2><p class="text-slate-600 mb-6">"I created The Sovereign Mind because I saw too many brilliant people held back by a single, invisible force: the need for external validation. My own journey taught me that true freedom isn't about achieving a certain status or goal, but about reclaiming the authority over your own mind. It's about learning to trust your own counsel above all others. This platform is my answer to the question: 'How do we build a life on our own terms?' It's not an easy path, but it's the only one that leads to genuine peace and self-respect."</p><p class="font-signature text-4xl text-slate-800">Tushar Garg</p><p class="text-slate-500">Founder, The Sovereign Mind</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gemini API Section -->
+        <section id="ai-guidance" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Your First Step with AI Guidance</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-8">Feeling stuck? Describe a challenge you're facing, and our AI guide will suggest a small, concrete first step you can take right now.</p>
+                
+                <div class="max-w-xl mx-auto">
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-200">
+                        <textarea id="challenge-input" class="w-full p-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500" rows="3" placeholder="For example: 'I'm afraid to ask for a raise at work.'"></textarea>
+                        <button id="generate-step-btn" class="mt-4 w-full bg-sky-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-600 transition-all text-lg shadow-md flex items-center justify-center gap-2">
+                            <span class="sparkle">✨</span>
+                            <span>Generate My First Step</span>
+                        </button>
+                        <div id="ai-step-loader" class="hidden mt-6 flex justify-center"><div class="loader"></div></div>
+                        <div id="ai-step-result" class="hidden mt-6 text-left bg-sky-50 border border-sky-200 p-4 rounded-lg">
+                            <p class="font-bold text-slate-800">Here's a small step to get you started:</p>
+                            <p id="ai-step-text" class="text-slate-700 mt-2"></p>
+                        </div>
+                        <div id="ai-step-error" class="hidden mt-6 text-left bg-red-50 border border-red-200 p-4 rounded-lg">
+                             <p class="font-bold text-red-800">Oops! Something went wrong. Please try again.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="start" class="py-20 bg-slate-50">
+            <div class="container mx-auto px-6 text-center"><h2 class="text-4xl md:text-5xl font-extrabold mb-4">Your inner compass is waiting.</h2><p class="text-lg text-slate-600 max-w-2xl mx-auto mb-8">The journey of a thousand miles begins with a single step. Your first step is simply deciding that you are worthy of your own trust. Ready to begin?</p><a href="#ai-guidance" class="bg-sky-500 text-white font-bold px-10 py-4 rounded-lg hover:bg-sky-600 transition-all text-lg shadow-lg">Choose Your First Step</a></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-12">
+        <div class="container mx-auto px-6 text-center"><p class="text-2xl font-bold text-white mb-4">The Sovereign Mind</p><div class="flex justify-center space-x-6 mb-6"><a href="#journal" class="hover:text-white">The Journal</a><a href="#course" class="hover:text-white">The Course</a><a href="#coaching" class="hover:text-white">Coaching</a></div><p>&copy; 2025 The Sovereign Mind. A project by Tushar Garg. All Rights Reserved.</p></div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="journal1" class="modal fixed inset-0 z-50 hidden items-center justify-center"><div class="modal-overlay absolute inset-0 bg-black/50 backdrop-blur-sm"></div><div class="modal-container bg-white w-11/12 md:max-w-2xl mx-auto rounded-xl shadow-lg z-50 overflow-y-auto p-8 relative max-h-[90vh]"><button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 text-3xl font-light">&times;</button><h3 class="text-2xl font-bold mb-4">The Non-Negotiable 'No': How to Reclaim Your Time and Energy</h3><div class="journal-content text-slate-600 space-y-4"><p>Saying "no" is not an act of aggression. It is an act of self-preservation. For many of us, "yes" is a default setting, a way to be seen as agreeable, helpful, and kind. But a "yes" without intention is a "no" to yourself. It's a "no" to your rest, your priorities, and your peace.</p><p>The first step is recognizing that your energy is a finite resource, not a renewable well for others to draw from at will. Before you agree to any request, pause. Ask yourself: "Does this align with my goals? Do I have the capacity for this right now? Am I doing this out of genuine desire or out of fear of disappointment?"</p><p>Start small. Decline a minor social invitation. Say "I can't right now, but maybe another time" to a non-urgent request at work. Each "no" is a rep, strengthening your muscle of self-respect. It isn't about being difficult; it's about being honest. A strategic "no" makes your "yes" more powerful, meaningful, and true.</p></div></div></div>
+    <div id="journal2" class="modal fixed inset-0 z-50 hidden items-center justify-center"><div class="modal-overlay absolute inset-0 bg-black/50 backdrop-blur-sm"></div><div class="modal-container bg-white w-11/12 md:max-w-2xl mx-auto rounded-xl shadow-lg z-50 overflow-y-auto p-8 relative max-h-[90vh]"><button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 text-3xl font-light">&times;</button><h3 class="text-2xl font-bold mb-4">Making Decisions Without a Committee: A 3-Step Guide</h3><div class="journal-content text-slate-600 space-y-4"><p>Outsourcing your decisions is a subtle form of self-abandonment. When you constantly poll friends, family, and colleagues, you're not seeking guidance; you're seeking consensus to absolve yourself of responsibility. The goal is to shift from seeking external validation to consulting your internal authority.</p><p>Here is a simple 3-step framework:</p><ol class="list-decimal list-inside space-y-2"><li><strong>Clarify the Core:</strong> What is the actual decision that needs to be made? Strip away the noise and the "what ifs." Is it about changing jobs, or is it about seeking more fulfilling work? Be precise.</li><li><strong>Consult Your Compass:</strong> Sit with the decision alone for 20 minutes. No phone, no distractions. How does each option feel in your body? Not what you think, but what you *feel*. Does one path feel expansive and light, while the other feels constricting and heavy? Your intuition is data.</li><li><strong>Commit and Correct:</strong> Make the choice that aligns best with your inner compass. Then, commit to it. Understand that no decision is final. You can always pivot. The goal isn't to make the "perfect" choice, but to trust that you are capable of handling the outcome, whatever it may be.</li></ol></div></div></div>
+    <div id="journal3" class="modal fixed inset-0 z-50 hidden items-center justify-center"><div class="modal-overlay absolute inset-0 bg-black/50 backdrop-blur-sm"></div><div class="modal-container bg-white w-11/12 md:max-w-2xl mx-auto rounded-xl shadow-lg z-50 overflow-y-auto p-8 relative max-h-[90vh]"><button class="modal-close absolute top-4 right-4 text-slate-500 hover:text-slate-800 text-3xl font-light">&times;</button><h3 class="text-2xl font-bold mb-4">From Needing to Wanting: Building Connections on a Foundation of Strength</h3><div class="journal-content text-slate-600 space-y-4"><p>Relationships built on neediness are fragile. They are transactional at their core: "I need you to validate me," "I need you to make me feel secure," "I need you to complete me." This places an impossible burden on the other person and leaves you perpetually vulnerable.</p><p>A sovereign approach to relationships starts with wholeness. You come to the table not as a half seeking its other part, but as a whole person choosing to share your life with another whole person. The shift is from "I need you" to "I choose you."</p><p>This requires you to be the source of your own validation and security. When you are content in your own company, you can engage with others from a place of want, not need. You want their companionship, you want their perspective, you want to share in their joy. This creates connections that are resilient, authentic, and free, because they are based on choice, not obligation.</p></div></div></div>
+    <div id="payment-modal" class="modal fixed inset-0 z-50 hidden items-center justify-center"><div class="modal-overlay absolute inset-0 bg-black/50 backdrop-blur-sm"></div><div class="modal-container bg-slate-800 text-white w-11/12 md:max-w-md mx-auto rounded-xl shadow-lg z-50 overflow-y-auto relative max-h-[90vh]"><button class="modal-close absolute top-4 right-4 text-slate-400 hover:text-white text-3xl font-light">&times;</button><div class="p-6"><h3 class="text-2xl font-bold mb-2">Complete Your Enrollment</h3><div class="bg-slate-700/50 p-4 rounded-lg mb-4"><p class="text-slate-300">You're enrolling in:</p><p class="text-lg font-bold text-white">The Sovereign Path</p><p class="text-2xl font-bold text-sky-400 mt-2">Total: ₹20,000</p></div><div class="mb-4"><div class="flex border-b border-slate-600"><button data-tab="upi" class="tab-btn flex-1 p-3 rounded-t-lg transition-colors active">UPI</button><button data-tab="card" class="tab-btn flex-1 p-3 rounded-t-lg transition-colors">Card</button><button data-tab="netbanking" class="tab-btn flex-1 p-3 rounded-t-lg transition-colors">Net Banking</button></div></div><form id="payment-form"><div id="upi" class="tab-content space-y-4"><div><label for="upi_id" class="block text-slate-300 mb-2 text-sm">UPI ID</label><input type="text" id="upi_id" placeholder="yourname@bank" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></div><div class="text-center text-slate-400">OR</div><div><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=tushargarg@exampleupi&pn=Tushar%20Garg&am=20000.00&cu=INR&tn=Sovereign%20Mind%20Course" alt="Scan to pay ₹20,000 for The Sovereign Path course" class="mx-auto rounded-lg border-4 border-slate-700"></div></div><div id="card" class="tab-content hidden space-y-4"><div><label for="card_number" class="block text-slate-300 mb-2 text-sm">Card Number</label><input type="text" id="card_number" placeholder="•••• •••• •••• ••••" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></div><div class="flex gap-4"><div class="flex-1"><label for="expiry" class="block text-slate-300 mb-2 text-sm">Expiry</label><input type="text" id="expiry" placeholder="MM / YY" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></div><div class="flex-1"><label for="cvv" class="block text-slate-300 mb-2 text-sm">CVV</label><input type="text" id="cvv" placeholder="•••" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-sky-500"></div></div></div><div id="netbanking" class="tab-content hidden"><label for="bank" class="block text-slate-300 mb-2 text-sm">Select Bank</label><select id="bank" class="w-full bg-slate-900 border border-slate-600 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-sky-500"><option>HDFC Bank</option><option>ICICI Bank</option><option>State Bank of India</option><option>Axis Bank</option><option>Kotak Mahindra Bank</option></select></div><div class="mt-6"><button type="submit" class="w-full bg-sky-500 text-white font-bold py-3 rounded-lg hover:bg-sky-600 transition-colors text-lg">Pay ₹20,000</button></div></form><div id="payment-success-message" class="hidden mt-4 bg-green-900/50 border border-green-700 text-green-300 p-4 rounded-lg text-center"><p class="font-bold text-lg">Payment Successful!</p><p>Welcome to The Sovereign Path. Check your email for next steps.</p></div></div></div></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // --- Gemini API Configuration ---
+            const API_KEY = ""; // Leave blank, will be handled by the environment
+            const TEXT_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
+            
+            // --- General Modal Logic ---
+            function openModal(modal) { if (modal == null) return; modal.classList.remove('hidden'); modal.classList.add('flex'); document.body.style.overflow = 'hidden'; const overlay = modal.querySelector('.modal-overlay'); overlay.addEventListener('click', () => closeModal(modal)); const closeButton = modal.querySelector('.modal-close'); closeButton.addEventListener('click', () => closeModal(modal)); }
+            function closeModal(modal) { if (modal == null) return; modal.classList.add('hidden'); modal.classList.remove('flex'); document.body.style.overflow = 'auto'; }
+
+            // --- Journal Modal ---
+            document.querySelectorAll('.modal-trigger').forEach(trigger => { trigger.addEventListener('click', () => { const modalId = trigger.getAttribute('data-modal'); const modal = document.getElementById(modalId); openModal(modal); }); });
+
+            // --- Consultation Form Logic ---
+            const showConsultFormBtn = document.getElementById('show-consult-form');
+            const consultForm = document.getElementById('consult-form');
+            const formSuccessMessage = document.getElementById('form-success-message');
+            const spotsText = document.getElementById('consultation-spots-text');
+            if (showConsultFormBtn) { showConsultFormBtn.addEventListener('click', () => { showConsultFormBtn.classList.add('hidden'); spotsText.classList.add('hidden'); consultForm.classList.remove('hidden'); }); }
+            if (consultForm) { consultForm.addEventListener('submit', (e) => { e.preventDefault(); consultForm.classList.add('hidden'); formSuccessMessage.classList.remove('hidden'); }); }
+
+            // --- Payment Modal Logic ---
+            const enrollBtn = document.getElementById('enroll-now-btn');
+            const paymentModal = document.getElementById('payment-modal');
+            const paymentForm = document.getElementById('payment-form');
+            const paymentSuccessMessage = document.getElementById('payment-success-message');
+            if (enrollBtn) { enrollBtn.addEventListener('click', () => { paymentForm.classList.remove('hidden'); paymentSuccessMessage.classList.add('hidden'); paymentForm.reset(); openModal(paymentModal); }); }
+            if (paymentForm) { paymentForm.addEventListener('submit', e => { e.preventDefault(); paymentForm.classList.add('hidden'); paymentSuccessMessage.classList.remove('hidden'); }); }
+            const tabButtons = paymentModal.querySelectorAll('.tab-btn');
+            const tabContents = paymentModal.querySelectorAll('.tab-content');
+            tabButtons.forEach(button => { button.addEventListener('click', () => { tabButtons.forEach(btn => btn.classList.remove('active')); tabContents.forEach(content => content.classList.add('hidden')); button.classList.add('active'); const tabId = button.getAttribute('data-tab'); document.getElementById(tabId).classList.remove('hidden'); }); });
+
+            // --- Generic Gemini Text Generation Function ---
+            async function generateGeminiText(prompt, loaderEl, resultEl, errorEl, resultTextEl, buttonEl) {
+                loaderEl.classList.remove('hidden');
+                resultEl.classList.add('hidden');
+                errorEl.classList.add('hidden');
+                buttonEl.disabled = true;
+
+                try {
+                    const payload = { contents: [{ parts: [{ text: prompt }] }] };
+                    const response = await fetch(TEXT_API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+                    if (!response.ok) throw new Error(`API request failed with status ${response.status}`);
+                    const data = await response.json();
+                    const text = data.candidates[0]?.content?.parts[0]?.text;
+                    if (text) {
+                        resultTextEl.innerText = text;
+                        resultEl.classList.remove('hidden');
+                    } else {
+                        throw new Error("No content received from API.");
+                    }
+                } catch (error) {
+                    console.error("Gemini API Error:", error);
+                    errorEl.classList.remove('hidden');
+                } finally {
+                    loaderEl.classList.add('hidden');
+                    buttonEl.disabled = false;
+                }
+            }
+            
+            // --- Gemini: Thought Reframer ---
+            const reframeBtn = document.getElementById('reframe-thought-btn');
+            reframeBtn.addEventListener('click', () => {
+                const negativeThought = document.getElementById('negative-thought-input').value;
+                if (!negativeThought.trim()) { alert('Please enter a thought to reframe.'); return; }
+                const prompt = `You are an expert in Cognitive Behavioral Therapy (CBT). A user has shared a negative thought. Your task is to reframe it into a more positive, balanced, and empowering perspective. Do not be dismissive. Acknowledge the feeling behind the thought, then offer a constructive reframe. The user's thought is: "${negativeThought}"`;
+                generateGeminiText(prompt, document.getElementById('reframe-loader'), document.getElementById('reframe-result'), document.getElementById('reframe-error'), document.getElementById('reframe-text'), reframeBtn);
+            });
+
+            // --- Gemini: First Step Generator ---
+            const generateStepBtn = document.getElementById('generate-step-btn');
+            generateStepBtn.addEventListener('click', () => {
+                const userChallenge = document.getElementById('challenge-input').value;
+                if (!userChallenge.trim()) { alert('Please describe your challenge first.'); return; }
+                const prompt = `You are a supportive and encouraging coach. A user is facing a challenge and needs a small, concrete, actionable first step. Do not be generic. Be specific and empathetic. The user's challenge is: "${userChallenge}". Provide one single, small first step they can take.`;
+                generateGeminiText(prompt, document.getElementById('ai-step-loader'), document.getElementById('ai-step-result'), document.getElementById('ai-step-error'), document.getElementById('ai-step-text'), generateStepBtn);
+            });
+        });
+    </script>
+
+</body>
+</html>
